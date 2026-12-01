@@ -23,7 +23,7 @@ My vision is to build **powerful and responsible AI agents** that augment human 
 
 **1) LLM Agents for Scientific Research**  
 Developing LLM agents that accelerate scientific research.
-Representative works: [EurekAgent](https://arxiv.org/abs/2606.13662), [IdeaReward](https://openreview.net/forum?id=KL3GMYps6X), [RIDAR](https://arxiv.org/abs/2610.31372), [OSWorld-Science](https://arxiv.org/abs/2609.39903).
+Representative works: [EurekAgent](https://arxiv.org/abs/2606.13662), [IdeaReward](https://arxiv.org/abs/2611.36487), [RIDAR](https://arxiv.org/abs/2610.31372), [OSWorld-Science](https://arxiv.org/abs/2609.39903).
 
 **2) General LLM Agents and Model Understanding**  
 Building and evaluating general-purpose agentic systems across complex tasks and environments, while studying the capability boundaries and internal mechanisms of LLMs.
@@ -31,7 +31,7 @@ Representative works: [AtomR](https://arxiv.org/abs/2411.16495), [LLMAEL](https:
 
 ## News
 
-- 💡 **[Oct 2026]** **[IdeaReward](https://openreview.net/forum?id=KL3GMYps6X)** is now on OpenReview. We benchmark and train reward models to evaluate research ideas.
+- 💡 **[Oct 2026]** **[IdeaReward](https://arxiv.org/abs/2611.36487)** is now on arXiv. We benchmark and train reward models to evaluate research ideas.
 - 🛡️ **[Oct 2026]** We introduced **[RIDAR](https://arxiv.org/abs/2610.31372)** to detect research integrity issues in autonomous research agents and intervene as they work.
 - 🔬 **[Sep 2026]** We introduced **[OSWorld-Science](https://arxiv.org/abs/2609.39903)**, a benchmark that tests how well computer use agents learn and use scientific software.
 - 🎉 **[Jun 2026]** We open-sourced **[EurekAgent](https://github.com/THU-Team-Eureka/EurekAgent)**, won the **BAAI Agent for Science Competition Highlight Award**, and gave an invited oral presentation at the 2026 BAAI Conference.
@@ -43,9 +43,9 @@ Representative works: [AtomR](https://arxiv.org/abs/2411.16495), [LLMAEL](https:
 
 ### LLM Agents for Scientific Research
 
-1. **[IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation](https://openreview.net/forum?id=KL3GMYps6X)**  
+1. **[IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation](https://arxiv.org/abs/2611.36487)**  
    <span style="color: rgb(100,0,0)">**Amy Xin**</span>\*, Xinming Xu\*, Yunjia Qi, Bin Xu, Lei Hou, Juanzi Li  
-   *OpenReview, 2026.*
+   *arXiv, 2026.*
 
 2. **[RIDAR: Safeguarding Research Integrity in Autonomous Research Agents via Automated Detection and Runtime Intervention](https://arxiv.org/abs/2610.31372)**  
    Jiening Siow\*, <span style="color: rgb(100,0,0)">**Amy Xin**</span>\*, Junjie Wang, Ziyu Tang, Zijun Yao, Yunjia Qi, Fanjin Zhang, Lei Hou, Jie Tang, Juanzi Li  
